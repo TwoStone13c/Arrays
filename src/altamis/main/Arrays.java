@@ -203,6 +203,22 @@ public class Arrays {
 		}
 	}
 	
+	public static void populate(byte[] array, byte base, byte maxExclusive) {
+		int range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			array[i] = (byte) (random.nextInt(range) + base);
+		}
+	}
+	
+	public static void populate(byte[][] array, byte base, byte maxExclusive) {
+		int range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			for (int a = 0; a < array[i].length; a++) {
+				array[i][a] = (byte) (random.nextInt(range) + base);
+			}
+		}
+	}
+	
 	public static void populate(short[] array) {
 		for (int i = 0; i < array.length; i++) {
 			array[i] = (short) random.nextInt();
@@ -213,6 +229,22 @@ public class Arrays {
 		for (int i = 0; i < array.length; i++) {
 			for (int a = 0; a < array[i].length; a++) {
 				array[i][a] = (short) random.nextInt();
+			}
+		}
+	}
+	
+	public static void populate(short[] array, short base, short maxExclusive) {
+		int range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			array[i] = (short) (random.nextInt(range) + base);
+		}
+	}
+	
+	public static void populate(short[][] array, short base, short maxExclusive) {
+		int range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			for (int a = 0; a < array[i].length; a++) {
+				array[i][a] = (short) (random.nextInt(range) + base);
 			}
 		}
 	}
@@ -231,6 +263,22 @@ public class Arrays {
 		}
 	}
 	
+	public static void populate(int[] array, int base, int maxExclusive) {
+		int range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			array[i] = random.nextInt(range) + base;
+		}
+	}
+	
+	public static void populate(int[][] array, int base, int maxExclusive) {
+		int range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			for (int a = 0; a < array[i].length; a++) {
+				array[i][a] = random.nextInt(range) + base;
+			}
+		}
+	}
+	
 	public static void populate(long[] array) {
 		for (int i = 0; i < array.length; i++) {
 			array[i] = random.nextLong();
@@ -241,6 +289,22 @@ public class Arrays {
 		for (int i = 0; i < array.length; i++) {
 			for (int a = 0; a < array[i].length; a++) {
 				array[i][a] = random.nextLong();
+			}
+		}
+	}
+	
+	public static void populate(long[] array, long base, long maxExclusive) {
+		long range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			array[i] =  random.nextLong(range) + base;
+		}
+	}
+	
+	public static void populate(long[][] array, long base, long maxExclusive) {
+		long range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			for (int a = 0; a < array[i].length; a++) {
+				array[i][a] = random.nextLong(range) + base;
 			}
 		}
 	}
@@ -259,6 +323,22 @@ public class Arrays {
 		}
 	}
 	
+	public static void populate(float[] array, float base, float maxExclusive) {
+		float range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			array[i] = random.nextFloat(range) + base;
+		}
+	}
+	
+	public static void populate(float[][] array, float base, float maxExclusive) {
+		float range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			for (int a = 0; a < array[i].length; a++) {
+				array[i][a] = random.nextFloat(range) + base;
+			}
+		}
+	}
+	
 	public static void populate(double[] array) {
 		for (int i = 0; i < array.length; i++) {
 			array[i] = random.nextDouble();
@@ -269,6 +349,22 @@ public class Arrays {
 		for (int i = 0; i < array.length; i++) {
 			for (int a = 0; a < array[i].length; a++) {
 				array[i][a] = random.nextDouble();
+			}
+		}
+	}
+	
+	public static void populate(double[] array, double base, double maxExclusive) {
+		double range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			array[i] = random.nextDouble(range) + base;
+		}
+	}
+	
+	public static void populate(double[][] array, double base, double maxExclusive) {
+		double range = maxExclusive - base;
+		for (int i = 0; i < array.length; i++) {
+			for (int a = 0; a < array[i].length; a++) {
+				array[i][a] = random.nextDouble(range) + base;
 			}
 		}
 	}
