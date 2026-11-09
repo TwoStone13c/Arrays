@@ -319,19 +319,19 @@ public class Arrays {
 	}
 	
 	public static void populate(float[] array) {
-		float range = Float.MAX_VALUE + Float.MAX_VALUE;
-		for (int i = 0; i < array.length; i++) {
-			array[i] = random.nextFloat(range) - Float.MAX_VALUE;
-		}
+	    float range = (float) Integer.MAX_VALUE - Integer.MIN_VALUE;
+	    for (int i = 0; i < array.length; i++) {
+	        array[i] = random.nextFloat(range) + Integer.MIN_VALUE;
+	    }
 	}
 	
 	public static void populate(float[][] array) {
-		float range = Float.MAX_VALUE + Float.MAX_VALUE;
-		for (int i = 0; i < array.length; i++) {
-			for (int a = 0; a < array[i].length; a++) {
-				array[i][a] = random.nextFloat(range) - Float.MAX_VALUE;
-			}
-		}
+	    float range = (float) Integer.MAX_VALUE - Integer.MIN_VALUE;
+	    for (int i = 0; i < array.length; i++) {
+	        for (int a = 0; a < array[i].length; a++) {
+	            array[i][a] = random.nextFloat(range) + Integer.MIN_VALUE;
+	        }
+	    }
 	}
 	
 	public static void populate(float[] array, float base, float maxExclusive) {
@@ -351,19 +351,19 @@ public class Arrays {
 	}
 	
 	public static void populate(double[] array) {
-		double range = Double.MAX_VALUE + Double.MAX_VALUE;
-		for (int i = 0; i < array.length; i++) {
-			array[i] = random.nextDouble(range) - Double.MAX_VALUE;
-		}
+	    double range = (double) Integer.MAX_VALUE - Integer.MIN_VALUE;
+	    for (int i = 0; i < array.length; i++) {
+	        array[i] = random.nextDouble(range) + Integer.MIN_VALUE;
+	    }
 	}
 	
 	public static void populate(double[][] array) {
-		double range = Double.MAX_VALUE + Double.MAX_VALUE;
-		for (int i = 0; i < array.length; i++) {
-			for (int a = 0; a < array[i].length; a++) {
-				array[i][a] = random.nextDouble(range) - Double.MAX_VALUE;
-			}
-		}
+	    double range = (double) Integer.MAX_VALUE - Integer.MIN_VALUE;
+	    for (int i = 0; i < array.length; i++) {
+	        for (int a = 0; a < array[i].length; a++) {
+	            array[i][a] = random.nextDouble(range) + Integer.MIN_VALUE;
+	        }
+	    }
 	}
 	
 	public static void populate(double[] array, double base, double maxExclusive) {
