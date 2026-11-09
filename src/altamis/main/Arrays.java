@@ -75,7 +75,7 @@ public class Arrays {
 			return;
 		}
 		for (int value : array) {
-			System.out.printf("%-10d ", value);
+			System.out.printf("%-15d ", value);
 		}
 		System.out.println();
 	}
@@ -86,7 +86,7 @@ public class Arrays {
 		}
 		for (int[] values : array) {
 			for (int value : values) {
-				System.out.printf("%-10d ", value);
+				System.out.printf("%-15d ", value);
 			}
 			System.out.println();
 		}
