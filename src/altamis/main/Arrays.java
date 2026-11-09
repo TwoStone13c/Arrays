@@ -9,8 +9,9 @@ public class Arrays {
 			return;
 		}
 		for (Object value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5s ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(Object[][] array) {
@@ -30,8 +31,9 @@ public class Arrays {
 			return;
 		}
 		for (byte value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5d ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(byte[][] array) {
@@ -40,7 +42,7 @@ public class Arrays {
 		}
 		for (byte[] values : array) {
 			for (byte value : values) {
-				System.out.printf("%-5s ", value);
+				System.out.printf("%-5d ", value);
 			}
 			System.out.println();
 		}
@@ -51,8 +53,9 @@ public class Arrays {
 			return;
 		}
 		for (short value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5d ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(short[][] array) {
@@ -61,7 +64,7 @@ public class Arrays {
 		}
 		for (short[] values : array) {
 			for (short value : values) {
-				System.out.printf("%-5s ", value);
+				System.out.printf("%-5d ", value);
 			}
 			System.out.println();
 		}
@@ -72,8 +75,9 @@ public class Arrays {
 			return;
 		}
 		for (int value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5d ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(int[][] array) {
@@ -82,7 +86,7 @@ public class Arrays {
 		}
 		for (int[] values : array) {
 			for (int value : values) {
-				System.out.printf("%-5s ", value);
+				System.out.printf("%-5d ", value);
 			}
 			System.out.println();
 		}
@@ -93,8 +97,9 @@ public class Arrays {
 			return;
 		}
 		for (long value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5d ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(long[][] array) {
@@ -103,7 +108,7 @@ public class Arrays {
 		}
 		for (long[] values : array) {
 			for (long value : values) {
-				System.out.printf("%-5s ", value);
+				System.out.printf("%-5d ", value);
 			}
 			System.out.println();
 		}
@@ -114,8 +119,9 @@ public class Arrays {
 			return;
 		}
 		for (float value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5f ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(float[][] array) {
@@ -124,7 +130,7 @@ public class Arrays {
 		}
 		for (float[] values : array) {
 			for (float value : values) {
-				System.out.printf("%-5s ", value);
+				System.out.printf("%-5f ", value);
 			}
 			System.out.println();
 		}
@@ -135,8 +141,9 @@ public class Arrays {
 			return;
 		}
 		for (double value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5f ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(double[][] array) {
@@ -145,7 +152,7 @@ public class Arrays {
 		}
 		for (double[] values : array) {
 			for (double value : values) {
-				System.out.printf("%-5s ", value);
+				System.out.printf("%-5f ", value);
 			}
 			System.out.println();
 		}
@@ -156,8 +163,9 @@ public class Arrays {
 			return;
 		}
 		for (char value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5c ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(char[][] array) {
@@ -166,7 +174,7 @@ public class Arrays {
 		}
 		for (char[] values : array) {
 			for (char value : values) {
-				System.out.printf("%-5s ", value);
+				System.out.printf("%-5c ", value);
 			}
 			System.out.println();
 		}
@@ -177,8 +185,9 @@ public class Arrays {
 			return;
 		}
 		for (boolean value : array) {
-			System.out.printf("%-5s %n", value);
+			System.out.printf("%-5b ", value);
 		}
+		System.out.println();
 	}
 	
 	public static void printArray(boolean[][] array) {
@@ -187,7 +196,7 @@ public class Arrays {
 		}
 		for (boolean[] values : array) {
 			for (boolean value : values) {
-				System.out.printf("%-5s ", value);
+				System.out.printf("%-5b ", value);
 			}
 			System.out.println();
 		}
