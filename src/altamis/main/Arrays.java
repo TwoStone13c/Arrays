@@ -53,7 +53,7 @@ public class Arrays {
 			return;
 		}
 		for (short value : array) {
-			System.out.printf("%-5d ", value);
+			System.out.printf("%-10d ", value);
 		}
 		System.out.println();
 	}
@@ -64,7 +64,7 @@ public class Arrays {
 		}
 		for (short[] values : array) {
 			for (short value : values) {
-				System.out.printf("%-5d ", value);
+				System.out.printf("%-10d ", value);
 			}
 			System.out.println();
 		}
@@ -75,7 +75,7 @@ public class Arrays {
 			return;
 		}
 		for (int value : array) {
-			System.out.printf("%-5d ", value);
+			System.out.printf("%-10d ", value);
 		}
 		System.out.println();
 	}
@@ -86,7 +86,7 @@ public class Arrays {
 		}
 		for (int[] values : array) {
 			for (int value : values) {
-				System.out.printf("%-5d ", value);
+				System.out.printf("%-10d ", value);
 			}
 			System.out.println();
 		}
@@ -97,7 +97,7 @@ public class Arrays {
 			return;
 		}
 		for (long value : array) {
-			System.out.printf("%-5d ", value);
+			System.out.printf("%-10d ", value);
 		}
 		System.out.println();
 	}
@@ -108,7 +108,7 @@ public class Arrays {
 		}
 		for (long[] values : array) {
 			for (long value : values) {
-				System.out.printf("%-5d ", value);
+				System.out.printf("%-10d ", value);
 			}
 			System.out.println();
 		}
@@ -119,7 +119,7 @@ public class Arrays {
 			return;
 		}
 		for (float value : array) {
-			System.out.printf("%-5f ", value);
+			System.out.printf("%-15f ", value);
 		}
 		System.out.println();
 	}
@@ -130,7 +130,7 @@ public class Arrays {
 		}
 		for (float[] values : array) {
 			for (float value : values) {
-				System.out.printf("%-5f ", value);
+				System.out.printf("%-15f ", value);
 			}
 			System.out.println();
 		}
@@ -141,7 +141,7 @@ public class Arrays {
 			return;
 		}
 		for (double value : array) {
-			System.out.printf("%-5f ", value);
+			System.out.printf("%-20f ", value);
 		}
 		System.out.println();
 	}
@@ -152,7 +152,7 @@ public class Arrays {
 		}
 		for (double[] values : array) {
 			for (double value : values) {
-				System.out.printf("%-5f ", value);
+				System.out.printf("%-20f ", value);
 			}
 			System.out.println();
 		}
