@@ -1,14 +1,15 @@
 package altamis.main;
 
 import java.util.Random;
+import java.util.function.IntFunction;
 import java.util.Arrays;
 
-public class Arrayshelper {
+public class ArraysHelper {
     static Random random = new Random();
 
     // ─── Printing ────────────────────────────────────────────────────────────
 
-    private static void printRow(java.util.function.IntFunction<String> fmt, int length) {
+    private static void printRow(IntFunction<String> fmt, int length) {
         StringBuilder sb = new StringBuilder(length * 16);
         for (int i = 0; i < length; i++) {
             sb.append(fmt.apply(i)).append(' ');
