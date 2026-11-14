@@ -1161,5 +1161,5 @@ public class Arraysbeta {
 
     public static Object[][] newArrayObject(int size1, int size2) {
         return new Object[size1][size2];
-    }   
+    }
 }   
