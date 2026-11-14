@@ -999,19 +999,167 @@ public class Arraysbeta {
         return copy;
     }
     
-    public static byte[] newArray(int size) {
-    	return new byte[size];
+ // ==================== BYTE ====================
+
+    public static byte[] newArrayByte(int size) {
+        return new byte[size];
     }
-    
-    public static byte[][] newArray(int size1, int size2) {
-    	return new byte[size1][size2];
+
+    public static byte[][] newArrayByte(int size1, int size2) {
+        return new byte[size1][size2];
     }
-    
-    public static byte[] newArrayPopulated(int size) {
-    	return returnArrayPopulated(new byte[size]);
+
+    public static byte[] newArrayPopulatedByte(int size) {
+        return returnArrayPopulated(new byte[size]);
     }
-    
-    public static byte[][] newArrayPopulated(int size1, int size2) {
-    	return returnArrayPopulated(new byte[size1][size2]);
+
+    public static byte[][] newArrayPopulatedByte(int size1, int size2) {
+        return returnArrayPopulated(new byte[size1][size2]);
     }
+
+    // ==================== SHORT ====================
+
+    public static short[] newArrayShort(int size) {
+        return new short[size];
+    }
+
+    public static short[][] newArrayShort(int size1, int size2) {
+        return new short[size1][size2];
+    }
+
+    public static short[] newArrayPopulatedShort(int size) {
+        return returnArrayPopulated(new short[size]);
+    }
+
+    public static short[][] newArrayPopulatedShort(int size1, int size2) {
+        return returnArrayPopulated(new short[size1][size2]);
+    }
+
+    // ==================== INT ====================
+
+    public static int[] newArrayInt(int size) {
+        return new int[size];
+    }
+
+    public static int[][] newArrayInt(int size1, int size2) {
+        return new int[size1][size2];
+    }
+
+    public static int[] newArrayPopulatedInt(int size) {
+        return returnArrayPopulated(new int[size]);
+    }
+
+    public static int[][] newArrayPopulatedInt(int size1, int size2) {
+        return returnArrayPopulated(new int[size1][size2]);
+    }
+
+    // ==================== LONG ====================
+
+    public static long[] newArrayLong(int size) {
+        return new long[size];
+    }
+
+    public static long[][] newArrayLong(int size1, int size2) {
+        return new long[size1][size2];
+    }
+
+    public static long[] newArrayPopulatedLong(int size) {
+        return returnArrayPopulated(new long[size]);
+    }
+
+    public static long[][] newArrayPopulatedLong(int size1, int size2) {
+        return returnArrayPopulated(new long[size1][size2]);
+    }
+
+    // ==================== FLOAT ====================
+
+    public static float[] newArrayFloat(int size) {
+        return new float[size];
+    }
+
+    public static float[][] newArrayFloat(int size1, int size2) {
+        return new float[size1][size2];
+    }
+
+    public static float[] newArrayPopulatedFloat(int size) {
+        return returnArrayPopulated(new float[size]);
+    }
+
+    public static float[][] newArrayPopulatedFloat(int size1, int size2) {
+        return returnArrayPopulated(new float[size1][size2]);
+    }
+
+    // ==================== DOUBLE ====================
+
+    public static double[] newArrayDouble(int size) {
+        return new double[size];
+    }
+
+    public static double[][] newArrayDouble(int size1, int size2) {
+        return new double[size1][size2];
+    }
+
+    public static double[] newArrayPopulatedDouble(int size) {
+        return returnArrayPopulated(new double[size]);
+    }
+
+    public static double[][] newArrayPopulatedDouble(int size1, int size2) {
+        return returnArrayPopulated(new double[size1][size2]);
+    }
+
+    // ==================== CHAR ====================
+
+    public static char[] newArrayChar(int size) {
+        return new char[size];
+    }
+
+    public static char[][] newArrayChar(int size1, int size2) {
+        return new char[size1][size2];
+    }
+
+    public static char[] newArrayPopulatedChar(int size) {
+        return returnArrayPopulated(new char[size]);
+    }
+
+    public static char[][] newArrayPopulatedChar(int size1, int size2) {
+        return returnArrayPopulated(new char[size1][size2]);
+    }
+
+    // ==================== BOOLEAN ====================
+
+    public static boolean[] newArrayBoolean(int size) {
+        return new boolean[size];
+    }
+
+    public static boolean[][] newArrayBoolean(int size1, int size2) {
+        return new boolean[size1][size2];
+    }
+
+    public static boolean[] newArrayPopulatedBoolean(int size) {
+        return returnArrayPopulated(new boolean[size]);
+    }
+
+    public static boolean[][] newArrayPopulatedBoolean(int size1, int size2) {
+        return returnArrayPopulated(new boolean[size1][size2]);
+    }
+
+    // ==================== STRING ====================
+
+    public static String[] newArrayString(int size) {
+        return new String[size];
+    }
+
+    public static String[][] newArrayString(int size1, int size2) {
+        return new String[size1][size2];
+    }
+
+    // ==================== OBJECT ====================
+
+    public static Object[] newArrayObject(int size) {
+        return new Object[size];
+    }
+
+    public static Object[][] newArrayObject(int size1, int size2) {
+        return new Object[size1][size2];
+    }   
 }   
