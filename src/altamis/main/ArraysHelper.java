@@ -1445,4 +1445,10 @@ public class ArraysHelper {
 		}
 		return sb.toString();
 	}
+	
+	public static void swap(byte[] array, int first, int second) {
+		byte tmp = array[first];
+		array[first] = array[second];
+		array[second] = tmp;
+	}
 }
