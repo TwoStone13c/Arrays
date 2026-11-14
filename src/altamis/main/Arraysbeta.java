@@ -510,5 +510,21 @@ public class Arraysbeta {
         return new Object[size1][size2];
     }
     
+    public static byte[] returnArray(byte[] array) {
+    	return array;
+    }
     
+    public static byte[][] returnArray(byte[][] array) {
+    	return array;
+    }
+    
+    public static byte[] returnArrayPopulated(byte[] array) {
+    	populate(array);
+    	return array;
+    }
+    
+    public static byte[][] returnArrayPopulated(byte[][] array) {
+    	populate(array);
+    	return array;
+    }
 }   
