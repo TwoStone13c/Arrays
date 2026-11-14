@@ -58,12 +58,12 @@ public class Arraysbeta {
 
     public static void printArray(long[] array) {
         if (array == null) return;
-        printRow(i -> String.format("%-10d", array[i]), array.length);
+        printRow(i -> String.format("%-19d", array[i]), array.length);
     }
 
     public static void printArray(long[][] array) {
         if (array == null) return;
-        for (long[] row : array) printRow(i -> String.format("%-10d", row[i]), row.length);
+        for (long[] row : array) printRow(i -> String.format("%-19d", row[i]), row.length);
     }
 
     public static void printArray(float[] array) {
