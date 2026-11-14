@@ -1526,25 +1526,210 @@ public class ArraysHelper {
 	    array[second] = tmp;
 	}
 	
-	public static void reverse(byte[] array, int start, int end) {
-		while (start < end) {
-			swap(array, start, end);
-			start++;
-			end--;
-		}
+	// ==================== SHORT ====================
+
+	public static void reverse(short[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
 	}
-	
-	public static void reverseV2(byte[] array, int start, int end) {
-		for (int i = 0; i < ((end - start) / 2); ++i) {
-			swap(array, i + start, end - i);
-		}
+
+	public static void reverseV2(short[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
 	}
-	
-	public static void reverseRecursive(byte[] array, int start, int end) {
-		if (start < end) {
-			swap(array, start, end);
-			
-			reverseRecursive(array, ++start, --end);
-		}
+
+	public static void reverseRecursive(short[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
 	}
+
+	// ==================== INT ====================
+
+	public static void reverse(int[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
+	}
+
+	public static void reverseV2(int[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
+	}
+
+	public static void reverseRecursive(int[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
+	}
+
+	// ==================== LONG ====================
+
+	public static void reverse(long[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
+	}
+
+	public static void reverseV2(long[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
+	}
+
+	public static void reverseRecursive(long[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
+	}
+
+	// ==================== FLOAT ====================
+
+	public static void reverse(float[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
+	}
+
+	public static void reverseV2(float[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
+	}
+
+	public static void reverseRecursive(float[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
+	}
+
+	// ==================== DOUBLE ====================
+
+	public static void reverse(double[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
+	}
+
+	public static void reverseV2(double[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
+	}
+
+	public static void reverseRecursive(double[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
+	}
+
+	// ==================== CHAR ====================
+
+	public static void reverse(char[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
+	}
+
+	public static void reverseV2(char[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
+	}
+
+	public static void reverseRecursive(char[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
+	}
+
+	// ==================== BOOLEAN ====================
+
+	public static void reverse(boolean[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
+	}
+
+	public static void reverseV2(boolean[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
+	}
+
+	public static void reverseRecursive(boolean[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
+	}
+
+	// ==================== STRING ====================
+
+	public static void reverse(String[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
+	}
+
+	public static void reverseV2(String[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
+	}
+
+	public static void reverseRecursive(String[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
+	}
+
+	// ==================== OBJECT ====================
+
+	public static void reverse(Object[] array, int start, int end) {
+	    while (start < end) {
+	        swap(array, start, end);
+	        start++;
+	        end--;
+	    }
+	}
+
+	public static void reverseV2(Object[] array, int start, int end) {
+	    for (int i = 0; i < ((end - start) / 2); ++i) {
+	        swap(array, i + start, end - i);
+	    }
+	}
+
+	public static void reverseRecursive(Object[] array, int start, int end) {
+	    if (start < end) {
+	        swap(array, start, end);
+	        reverseRecursive(array, ++start, --end);
+	    }
+	}   
 }
