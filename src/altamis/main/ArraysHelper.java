@@ -282,6 +282,16 @@ public class ArraysHelper {
 		for (char[] row : array)
 			populate(row);
 	}
+	
+	public static void populate(char[] array, char base, char maxExclusive) {
+	    int range = maxExclusive - base;
+	    for (int i = 0; i < array.length; i++)
+	        array[i] = (char) (random.nextInt(range) + base);
+	}
+
+	public static void populate(char[][] array, char base, char maxExclusive) {
+	    for (char[] row : array) populate(row, base, maxExclusive);
+	}   
 
 	// ==================== BYTE ====================
 
