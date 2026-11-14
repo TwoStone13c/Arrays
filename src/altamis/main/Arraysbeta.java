@@ -1,6 +1,7 @@
 package altamis.main;
 
 import java.util.Random;
+import java.util.Arrays;
 
 public class Arraysbeta {
     static Random random = new Random();
@@ -510,21 +511,203 @@ public class Arraysbeta {
         return new Object[size1][size2];
     }
     
+ // ==================== BYTE ====================
+
     public static byte[] returnArray(byte[] array) {
-    	return array;
+        return array;
     }
-    
+
     public static byte[][] returnArray(byte[][] array) {
-    	return array;
+        return array;
     }
-    
+
     public static byte[] returnArrayPopulated(byte[] array) {
-    	populate(array);
-    	return array;
+        byte[] copy = Arrays.copyOf(array, array.length);
+        populate(copy);
+        return copy;
     }
-    
+
     public static byte[][] returnArrayPopulated(byte[][] array) {
-    	populate(array);
-    	return array;
+        byte[][] copy = new byte[array.length][];
+        for (int i = 0; i < array.length; i++) {
+            copy[i] = Arrays.copyOf(array[i], array[i].length);
+        }
+        populate(copy);
+        return copy;
+    }
+
+    // ==================== SHORT ====================
+
+    public static short[] returnArray(short[] array) {
+        return array;
+    }
+
+    public static short[][] returnArray(short[][] array) {
+        return array;
+    }
+
+    public static short[] returnArrayPopulated(short[] array) {
+        short[] copy = Arrays.copyOf(array, array.length);
+        populate(copy);
+        return copy;
+    }
+
+    public static short[][] returnArrayPopulated(short[][] array) {
+        short[][] copy = new short[array.length][];
+        for (int i = 0; i < array.length; i++) {
+            copy[i] = Arrays.copyOf(array[i], array[i].length);
+        }
+        populate(copy);
+        return copy;
+    }
+
+    // ==================== INT ====================
+
+    public static int[] returnArray(int[] array) {
+        return array;
+    }
+
+    public static int[][] returnArray(int[][] array) {
+        return array;
+    }
+
+    public static int[] returnArrayPopulated(int[] array) {
+        int[] copy = Arrays.copyOf(array, array.length);
+        populate(copy);
+        return copy;
+    }
+
+    public static int[][] returnArrayPopulated(int[][] array) {
+        int[][] copy = new int[array.length][];
+        for (int i = 0; i < array.length; i++) {
+            copy[i] = Arrays.copyOf(array[i], array[i].length);
+        }
+        populate(copy);
+        return copy;
+    }
+
+    // ==================== LONG ====================
+
+    public static long[] returnArray(long[] array) {
+        return array;
+    }
+
+    public static long[][] returnArray(long[][] array) {
+        return array;
+    }
+
+    public static long[] returnArrayPopulated(long[] array) {
+        long[] copy = Arrays.copyOf(array, array.length);
+        populate(copy);
+        return copy;
+    }
+
+    public static long[][] returnArrayPopulated(long[][] array) {
+        long[][] copy = new long[array.length][];
+        for (int i = 0; i < array.length; i++) {
+            copy[i] = Arrays.copyOf(array[i], array[i].length);
+        }
+        populate(copy);
+        return copy;
+    }
+
+    // ==================== FLOAT ====================
+
+    public static float[] returnArray(float[] array) {
+        return array;
+    }
+
+    public static float[][] returnArray(float[][] array) {
+        return array;
+    }
+
+    public static float[] returnArrayPopulated(float[] array) {
+        float[] copy = Arrays.copyOf(array, array.length);
+        populate(copy);
+        return copy;
+    }
+
+    public static float[][] returnArrayPopulated(float[][] array) {
+        float[][] copy = new float[array.length][];
+        for (int i = 0; i < array.length; i++) {
+            copy[i] = Arrays.copyOf(array[i], array[i].length);
+        }
+        populate(copy);
+        return copy;
+    }
+
+    // ==================== DOUBLE ====================
+
+    public static double[] returnArray(double[] array) {
+        return array;
+    }
+
+    public static double[][] returnArray(double[][] array) {
+        return array;
+    }
+
+    public static double[] returnArrayPopulated(double[] array) {
+        double[] copy = Arrays.copyOf(array, array.length);
+        populate(copy);
+        return copy;
+    }
+
+    public static double[][] returnArrayPopulated(double[][] array) {
+        double[][] copy = new double[array.length][];
+        for (int i = 0; i < array.length; i++) {
+            copy[i] = Arrays.copyOf(array[i], array[i].length);
+        }
+        populate(copy);
+        return copy;
+    }
+
+    // ==================== CHAR ====================
+
+    public static char[] returnArray(char[] array) {
+        return array;
+    }
+
+    public static char[][] returnArray(char[][] array) {
+        return array;
+    }
+
+    public static char[] returnArrayPopulated(char[] array) {
+        char[] copy = Arrays.copyOf(array, array.length);
+        populate(copy);
+        return copy;
+    }
+
+    public static char[][] returnArrayPopulated(char[][] array) {
+        char[][] copy = new char[array.length][];
+        for (int i = 0; i < array.length; i++) {
+            copy[i] = Arrays.copyOf(array[i], array[i].length);
+        }
+        populate(copy);
+        return copy;
+    }
+
+    // ==================== BOOLEAN ====================
+
+    public static boolean[] returnArray(boolean[] array) {
+        return array;
+    }
+
+    public static boolean[][] returnArray(boolean[][] array) {
+        return array;
+    }
+
+    public static boolean[] returnArrayPopulated(boolean[] array) {
+        boolean[] copy = Arrays.copyOf(array, array.length);
+        populate(copy);
+        return copy;
+    }
+
+    public static boolean[][] returnArrayPopulated(boolean[][] array) {
+        boolean[][] copy = new boolean[array.length][];
+        for (int i = 0; i < array.length; i++) {
+            copy[i] = Arrays.copyOf(array[i], array[i].length);
+        }
+        populate(copy);
+        return copy;
     }
 }   
