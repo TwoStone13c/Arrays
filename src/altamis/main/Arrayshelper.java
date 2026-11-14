@@ -3,7 +3,7 @@ package altamis.main;
 import java.util.Random;
 import java.util.Arrays;
 
-public class Arraysbeta {
+public class Arrayshelper {
     static Random random = new Random();
 
     // ─── Printing ────────────────────────────────────────────────────────────
@@ -299,6 +299,30 @@ public class Arraysbeta {
         int size1 = random.nextInt(maxExclusive1 - base1) + base1;
         int size2 = random.nextInt(maxExclusive2 - base2) + base2;
         return new short[size1][size2];
+    }
+    
+    public static int[] newRandomSize1dArrayInt() {
+        return new int[random.nextInt(1000)];
+    }
+
+    public static int[] newRandomSize1dArrayInt(int base, int maxExclusive) {
+        return new int[random.nextInt(maxExclusive - base) + base];
+    }
+    
+    public static int[][] newRandomSize2dArrayInt() {
+        int size = random.nextInt(1000);
+        return new int[size][size];
+    }
+
+    public static int[][] newRandomSize2dArrayInt(int base, int maxExclusive) {
+        int size = random.nextInt(maxExclusive - base) + base;
+        return new int[size][size];
+    }
+    
+    public static int[][] newRandomSize2dArrayInt(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int s1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int s2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new int[s1][s2];
     }
 
     // ==================== LONG ====================
