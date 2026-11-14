@@ -1446,9 +1446,83 @@ public class ArraysHelper {
 		return sb.toString();
 	}
 	
+	// ==================== BYTE ====================
+
 	public static void swap(byte[] array, int first, int second) {
-		byte tmp = array[first];
-		array[first] = array[second];
-		array[second] = tmp;
+	    byte tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
 	}
+
+	// ==================== SHORT ====================
+
+	public static void swap(short[] array, int first, int second) {
+	    short tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}
+
+	// ==================== INT ====================
+
+	public static void swap(int[] array, int first, int second) {
+	    int tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}
+
+	// ==================== LONG ====================
+
+	public static void swap(long[] array, int first, int second) {
+	    long tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}
+
+	// ==================== FLOAT ====================
+
+	public static void swap(float[] array, int first, int second) {
+	    float tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}
+
+	// ==================== DOUBLE ====================
+
+	public static void swap(double[] array, int first, int second) {
+	    double tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}
+
+	// ==================== CHAR ====================
+
+	public static void swap(char[] array, int first, int second) {
+	    char tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}
+
+	// ==================== BOOLEAN ====================
+
+	public static void swap(boolean[] array, int first, int second) {
+	    boolean tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}
+
+	// ==================== STRING ====================
+
+	public static void swap(String[] array, int first, int second) {
+	    String tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}
+
+	// ==================== OBJECT ====================
+
+	public static void swap(Object[] array, int first, int second) {
+	    Object tmp = array[first];
+	    array[first] = array[second];
+	    array[second] = tmp;
+	}   
 }
