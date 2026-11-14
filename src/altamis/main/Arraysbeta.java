@@ -1162,4 +1162,23 @@ public class Arraysbeta {
     public static Object[][] newArrayObject(int size1, int size2) {
         return new Object[size1][size2];
     }
+    
+    public static String toString(byte[] array) {
+        StringBuilder sb = new StringBuilder(array.length * 6);
+        for (byte value : array) {
+            sb.append(String.format("%-5d ", value));
+        }
+        return sb.toString();
+    }
+
+    public static String toString(byte[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (byte[] values : array) {
+            for (byte value : values) {
+                sb.append(String.format("%-5d ", value));
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }
 }   
