@@ -239,4 +239,274 @@ public class Arraysbeta {
     public static void populate(char[][] array) {
         for (char[] row : array) populate(row);
     }
+    
+ // ==================== BYTE ====================
+
+    public static byte[] newRandomSize1dArrayByte() {
+        int size = random.nextInt(1000);
+        return new byte[size];
+    }
+
+    public static byte[] newRandomSize1dArrayByte(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new byte[size];
+    }
+
+    public static byte[][] newRandomSize2dArrayByte() {
+        int size = random.nextInt(1000);
+        return new byte[size][size];
+    }
+
+    public static byte[][] newRandomSize2dArrayByte(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new byte[size][size];
+    }
+
+    public static byte[][] newRandomSize2dArrayByte(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new byte[size1][size2];
+    }
+
+    // ==================== SHORT ====================
+
+    public static short[] newRandomSize1dArrayShort() {
+        int size = random.nextInt(1000);
+        return new short[size];
+    }
+
+    public static short[] newRandomSize1dArrayShort(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new short[size];
+    }
+
+    public static short[][] newRandomSize2dArrayShort() {
+        int size = random.nextInt(1000);
+        return new short[size][size];
+    }
+
+    public static short[][] newRandomSize2dArrayShort(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new short[size][size];
+    }
+
+    public static short[][] newRandomSize2dArrayShort(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new short[size1][size2];
+    }
+
+    // ==================== LONG ====================
+
+    public static long[] newRandomSize1dArrayLong() {
+        int size = random.nextInt(1000);
+        return new long[size];
+    }
+
+    public static long[] newRandomSize1dArrayLong(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new long[size];
+    }
+
+    public static long[][] newRandomSize2dArrayLong() {
+        int size = random.nextInt(1000);
+        return new long[size][size];
+    }
+
+    public static long[][] newRandomSize2dArrayLong(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new long[size][size];
+    }
+
+    public static long[][] newRandomSize2dArrayLong(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new long[size1][size2];
+    }
+
+    // ==================== FLOAT ====================
+
+    public static float[] newRandomSize1dArrayFloat() {
+        int size = random.nextInt(1000);
+        return new float[size];
+    }
+
+    public static float[] newRandomSize1dArrayFloat(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new float[size];
+    }
+
+    public static float[][] newRandomSize2dArrayFloat() {
+        int size = random.nextInt(1000);
+        return new float[size][size];
+    }
+
+    public static float[][] newRandomSize2dArrayFloat(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new float[size][size];
+    }
+
+    public static float[][] newRandomSize2dArrayFloat(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new float[size1][size2];
+    }
+
+    // ==================== DOUBLE ====================
+
+    public static double[] newRandomSize1dArrayDouble() {
+        int size = random.nextInt(1000);
+        return new double[size];
+    }
+
+    public static double[] newRandomSize1dArrayDouble(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new double[size];
+    }
+
+    public static double[][] newRandomSize2dArrayDouble() {
+        int size = random.nextInt(1000);
+        return new double[size][size];
+    }
+
+    public static double[][] newRandomSize2dArrayDouble(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new double[size][size];
+    }
+
+    public static double[][] newRandomSize2dArrayDouble(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new double[size1][size2];
+    }
+
+    // ==================== CHAR ====================
+
+    public static char[] newRandomSize1dArrayChar() {
+        int size = random.nextInt(1000);
+        return new char[size];
+    }
+
+    public static char[] newRandomSize1dArrayChar(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new char[size];
+    }
+
+    public static char[][] newRandomSize2dArrayChar() {
+        int size = random.nextInt(1000);
+        return new char[size][size];
+    }
+
+    public static char[][] newRandomSize2dArrayChar(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new char[size][size];
+    }
+
+    public static char[][] newRandomSize2dArrayChar(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new char[size1][size2];
+    }
+
+    // ==================== BOOLEAN ====================
+
+    public static boolean[] newRandomSize1dArrayBoolean() {
+        int size = random.nextInt(1000);
+        return new boolean[size];
+    }
+
+    public static boolean[] newRandomSize1dArrayBoolean(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new boolean[size];
+    }
+
+    public static boolean[][] newRandomSize2dArrayBoolean() {
+        int size = random.nextInt(1000);
+        return new boolean[size][size];
+    }
+
+    public static boolean[][] newRandomSize2dArrayBoolean(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new boolean[size][size];
+    }
+
+    public static boolean[][] newRandomSize2dArrayBoolean(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new boolean[size1][size2];
+    }
+
+    // ==================== STRING (Object) ====================
+
+    public static String[] newRandomSize1dArrayString() {
+        int size = random.nextInt(1000);
+        return new String[size];
+    }
+
+    public static String[] newRandomSize1dArrayString(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new String[size];
+    }
+
+    public static String[][] newRandomSize2dArrayString() {
+        int size = random.nextInt(1000);
+        return new String[size][size];
+    }
+
+    public static String[][] newRandomSize2dArrayString(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new String[size][size];
+    }
+
+    public static String[][] newRandomSize2dArrayString(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new String[size1][size2];
+    }
+
+    // ==================== OBJECT (generic) ====================
+
+    public static Object[] newRandomSize1dArrayObject() {
+        int size = random.nextInt(1000);
+        return new Object[size];
+    }
+
+    public static Object[] newRandomSize1dArrayObject(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new Object[size];
+    }
+
+    public static Object[][] newRandomSize2dArrayObject() {
+        int size = random.nextInt(1000);
+        return new Object[size][size];
+    }
+
+    public static Object[][] newRandomSize2dArrayObject(int base, int maxExclusive) {
+        int range = maxExclusive - base;
+        int size = random.nextInt(range) + base;
+        return new Object[size][size];
+    }
+
+    public static Object[][] newRandomSize2dArrayObject(int base1, int maxExclusive1, int base2, int maxExclusive2) {
+        int size1 = random.nextInt(maxExclusive1 - base1) + base1;
+        int size2 = random.nextInt(maxExclusive2 - base2) + base2;
+        return new Object[size1][size2];
+    }   
 }   
