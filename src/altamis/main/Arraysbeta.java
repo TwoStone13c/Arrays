@@ -998,4 +998,20 @@ public class Arraysbeta {
         populate(copy);
         return copy;
     }
+    
+    public static byte[] newArray(int size) {
+    	return new byte[size];
+    }
+    
+    public static byte[][] newArray(int size1, int size2) {
+    	return new byte[size1][size2];
+    }
+    
+    public static byte[] newArrayPopulated(int size) {
+    	return returnArrayPopulated(new byte[size]);
+    }
+    
+    public static byte[][] newArrayPopulated(int size1, int size2) {
+    	return returnArrayPopulated(new byte[size1][size2]);
+    }
 }   
