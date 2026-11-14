@@ -1524,5 +1524,27 @@ public class ArraysHelper {
 	    Object tmp = array[first];
 	    array[first] = array[second];
 	    array[second] = tmp;
-	}   
+	}
+	
+	public static void reverse(byte[] array, int start, int end) {
+		while (start < end) {
+			swap(array, start, end);
+			start++;
+			end--;
+		}
+	}
+	
+	public static void reverseV2(byte[] array, int start, int end) {
+		for (int i = 0; i < ((end - start) / 2); ++i) {
+			swap(array, ++start, --end);
+		}
+	}
+	
+	public static void reverseRecursive(byte[] array, int start, int end) {
+		if (start < end) {
+			swap(array, start, end);
+			
+			reverseRecursive(array, ++start, --end);
+		}
+	}
 }
