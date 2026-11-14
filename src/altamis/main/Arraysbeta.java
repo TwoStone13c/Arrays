@@ -1163,6 +1163,8 @@ public class Arraysbeta {
         return new Object[size1][size2];
     }
     
+ // ==================== BYTE ====================
+
     public static String toString(byte[] array) {
         StringBuilder sb = new StringBuilder(array.length * 6);
         for (byte value : array) {
@@ -1181,4 +1183,193 @@ public class Arraysbeta {
         }
         return sb.toString();
     }
+
+    // ==================== SHORT ====================
+
+    public static String toString(short[] array) {
+        StringBuilder sb = new StringBuilder(array.length * 6);
+        for (short value : array) {
+            sb.append(String.format("%-5d ", value));
+        }
+        return sb.toString();
+    }
+
+    public static String toString(short[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (short[] values : array) {
+            for (short value : values) {
+                sb.append(String.format("%-5d ", value));
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }
+
+    // ==================== INT ====================
+
+    public static String toString(int[] array) {
+        StringBuilder sb = new StringBuilder(array.length * 6);
+        for (int value : array) {
+            sb.append(String.format("%-5d ", value));
+        }
+        return sb.toString();
+    }
+
+    public static String toString(int[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (int[] values : array) {
+            for (int value : values) {
+                sb.append(String.format("%-5d ", value));
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }
+
+ // ==================== LONG ====================
+
+    public static String toString(long[] array) {
+        StringBuilder sb = new StringBuilder(array.length * 20);
+        for (long value : array) {
+            sb.append(String.format("%-19d ", value));
+        }
+        return sb.toString();
+    }
+
+    public static String toString(long[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (long[] values : array) {
+            for (long value : values) {
+                sb.append(String.format("%-19d ", value));
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }
+
+    // ==================== FLOAT ====================
+
+    public static String toString(float[] array) {
+        StringBuilder sb = new StringBuilder(array.length * 16);
+        for (float value : array) {
+            sb.append(String.format("%-15f ", value));
+        }
+        return sb.toString();
+    }
+
+    public static String toString(float[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (float[] values : array) {
+            for (float value : values) {
+                sb.append(String.format("%-15f ", value));
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }
+
+    // ==================== DOUBLE ====================
+
+    public static String toString(double[] array) {
+        StringBuilder sb = new StringBuilder(array.length * 21);
+        for (double value : array) {
+            sb.append(String.format("%-20f ", value));
+        }
+        return sb.toString();
+    }
+
+    public static String toString(double[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (double[] values : array) {
+            for (double value : values) {
+                sb.append(String.format("%-20f ", value));
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }   
+
+    // ==================== CHAR ====================
+
+    public static String toString(char[] array) {
+        StringBuilder sb = new StringBuilder(array.length * 2);
+        for (char value : array) {
+            sb.append(value).append(' ');
+        }
+        return sb.toString();
+    }
+
+    public static String toString(char[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (char[] values : array) {
+            for (char value : values) {
+                sb.append(value).append(' ');
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }
+
+    // ==================== BOOLEAN ====================
+
+    public static String toString(boolean[] array) {
+        StringBuilder sb = new StringBuilder(array.length * 6);
+        for (boolean value : array) {
+            sb.append(String.format("%-5s ", value));
+        }
+        return sb.toString();
+    }
+
+    public static String toString(boolean[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (boolean[] values : array) {
+            for (boolean value : values) {
+                sb.append(String.format("%-5s ", value));
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }
+
+    // ==================== STRING ====================
+
+    public static String toString(String[] array) {
+        StringBuilder sb = new StringBuilder();
+        for (String value : array) {
+            sb.append(value).append(' ');
+        }
+        return sb.toString();
+    }
+
+    public static String toString(String[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (String[] values : array) {
+            for (String value : values) {
+                sb.append(value).append(' ');
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }
+
+    // ==================== OBJECT ====================
+
+    public static String toString(Object[] array) {
+        StringBuilder sb = new StringBuilder();
+        for (Object value : array) {
+            sb.append(value).append(' ');
+        }
+        return sb.toString();
+    }
+
+    public static String toString(Object[][] array) {
+        StringBuilder sb = new StringBuilder();
+        for (Object[] values : array) {
+            for (Object value : values) {
+                sb.append(value).append(' ');
+            }
+            sb.append('\n');
+        }
+        return sb.toString();
+    }   
 }   
