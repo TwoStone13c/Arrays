@@ -1536,7 +1536,7 @@ public class ArraysHelper {
 	
 	public static void reverseV2(byte[] array, int start, int end) {
 		for (int i = 0; i < ((end - start) / 2); ++i) {
-			swap(array, ++start, --end);
+			swap(array, i + start, end - i);
 		}
 	}
 	
