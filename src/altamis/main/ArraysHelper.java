@@ -1764,23 +1764,473 @@ public class ArraysHelper {
 	    }
 	}
 	
-	public static int find(byte[] array, byte searchFor) {
-		for (int i = 0; i < array.length; i++) {
-			if (array[i] == searchFor)
-				return i;
-		}
-		return -1;
+	// ==================== BYTE ====================
+
+	public static int findFirst(byte[] array, byte searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i] == searchFor)
+	            return i;
+	    }
+	    return -1;
 	}
-	
-	public static int[] find(byte[][] array, byte searchFor) {
-		for (int i = 0; i < array.length; i++) {
-			int a = find(array[i], searchFor);
-			if (a != -1) {
-				int[] pos = {i,a};
-				return pos;
-			}
-		}
-		int[] pos2 = {-1, -1};
-		return pos2;
+
+	public static int[] findAll(byte[] array, byte searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            result[idx++] = i;
+	    return result;
 	}
+
+	public static int[] findFirst(byte[][] array, byte searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(byte[][] array, byte searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== SHORT ====================
+
+	public static int findFirst(short[] array, short searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i] == searchFor)
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(short[] array, short searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(short[][] array, short searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(short[][] array, short searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== INT ====================
+
+	public static int findFirst(int[] array, int searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i] == searchFor)
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(int[] array, int searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(int[][] array, int searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(int[][] array, int searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== LONG ====================
+
+	public static int findFirst(long[] array, long searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i] == searchFor)
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(long[] array, long searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(long[][] array, long searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(long[][] array, long searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== FLOAT ====================
+
+	public static int findFirst(float[] array, float searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i] == searchFor)
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(float[] array, float searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(float[][] array, float searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(float[][] array, float searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== DOUBLE ====================
+
+	public static int findFirst(double[] array, double searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i] == searchFor)
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(double[] array, double searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(double[][] array, double searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(double[][] array, double searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== CHAR ====================
+
+	public static int findFirst(char[] array, char searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i] == searchFor)
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(char[] array, char searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(char[][] array, char searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(char[][] array, char searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== BOOLEAN ====================
+
+	public static int findFirst(boolean[] array, boolean searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i] == searchFor)
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(boolean[] array, boolean searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i] == searchFor)
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(boolean[][] array, boolean searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(boolean[][] array, boolean searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j] == searchFor)
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== STRING ====================
+
+	public static int findFirst(String[] array, String searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i].equals(searchFor))
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(String[] array, String searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i].equals(searchFor))
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i].equals(searchFor))
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(String[][] array, String searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(String[][] array, String searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j].equals(searchFor))
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j].equals(searchFor))
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}
+
+	// ==================== OBJECT ====================
+
+	public static int findFirst(Object[] array, Object searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        if (array[i].equals(searchFor))
+	            return i;
+	    }
+	    return -1;
+	}
+
+	public static int[] findAll(Object[] array, Object searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i].equals(searchFor))
+	            count++;
+	    int[] result = new int[count];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        if (array[i].equals(searchFor))
+	            result[idx++] = i;
+	    return result;
+	}
+
+	public static int[] findFirst(Object[][] array, Object searchFor) {
+	    for (int i = 0; i < array.length; i++) {
+	        int a = findFirst(array[i], searchFor);
+	        if (a != -1)
+	            return new int[]{i, a};
+	    }
+	    return new int[]{-1, -1};
+	}
+
+	public static int[][] findAll(Object[][] array, Object searchFor) {
+	    int count = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j].equals(searchFor))
+	                count++;
+	    int[][] result = new int[count][];
+	    int idx = 0;
+	    for (int i = 0; i < array.length; i++)
+	        for (int j = 0; j < array[i].length; j++)
+	            if (array[i][j].equals(searchFor))
+	                result[idx++] = new int[]{i, j};
+	    return result;
+	}   
 }
