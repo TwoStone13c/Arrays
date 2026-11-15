@@ -2232,5 +2232,105 @@ public class ArraysHelper {
 	            if (array[i][j].equals(searchFor))
 	                result[idx++] = new int[]{i, j};
 	    return result;
-	}   
+	}
+	
+	public static boolean isOnBoard(byte[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(byte[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(short[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(short[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(int[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(int[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(long[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(long[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(float[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(float[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(double[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(double[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(char[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(char[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(boolean[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(boolean[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(String[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(String[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
+	
+	public static boolean isOnBoard(Object[] array, int posX) {
+		return posX >= 0 &&
+				posX < array.length;
+	}
+	
+	public static boolean isOnBoard(Object[][] array, int posX, int posY) {
+		return posX >= 0 && posY >= 0 &&
+				posX < array[0].length && posY < array.length;
+	}
 }
