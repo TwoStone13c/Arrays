@@ -2347,4 +2347,18 @@ public class ArraysHelper {
 			floodFill(array, x - 1, y);
 		}
 	}
+	
+	public static void shuffle(byte[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(byte[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
 }
