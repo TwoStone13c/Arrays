@@ -2487,4 +2487,18 @@ public class ArraysHelper {
 			swap(array, random.nextInt(array.length), random.nextInt(array.length));
 		}
 	}
+	
+	public static byte[] concatArray(byte[] array1, byte[] array2) {
+		int i = 0;
+		byte[] array3 = new byte[array1.length + array2.length];
+		for (; i < array1.length; i++) {
+			array3[i] = array1[i];
+		}
+		
+		for (; i < array1.length + array2.length; i++) {
+			array3[i] = array2[i];
+		}
+		
+		return array3;
+	}
 }
