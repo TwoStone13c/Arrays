@@ -1763,4 +1763,24 @@ public class ArraysHelper {
 	        reverseRecursive(array, ++start, --end);
 	    }
 	}
+	
+	public static int find(byte[] array, byte searchFor) {
+		for (int i = 0; i < array.length; i++) {
+			if (array[i] == searchFor)
+				return i;
+		}
+		return -1;
+	}
+	
+	public static int[] find(byte[][] array, byte searchFor) {
+		for (int i = 0; i < array.length; i++) {
+			int a = find(array[i], searchFor);
+			if (a != -1) {
+				int[] pos = {i,a};
+				return pos;
+			}
+		}
+		int[] pos2 = {-1, -1};
+		return pos2;
+	}
 }
