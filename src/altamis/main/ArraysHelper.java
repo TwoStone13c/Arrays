@@ -2489,140 +2489,160 @@ public class ArraysHelper {
 	}
 	
 	public static byte[] concatArray(byte[] array1, byte[] array2) {
-		int i = 0;
+		int pos = 0;
 		byte[] array3 = new byte[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static short[] concatArray(short[] array1, short[] array2) {
-		int i = 0;
+		int pos = 0;
 		short[] array3 = new short[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static int[] concatArray(int[] array1, int[] array2) {
-		int i = 0;
+		int pos = 0;
 		int[] array3 = new int[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static long[] concatArray(long[] array1, long[] array2) {
-		int i = 0;
+		int pos = 0;
 		long[] array3 = new long[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static float[] concatArray(float[] array1, float[] array2) {
-		int i = 0;
+		int pos = 0;
 		float[] array3 = new float[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static double[] concatArray(double[] array1, double[] array2) {
-		int i = 0;
+		int pos = 0;
 		double[] array3 = new double[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static char[] concatArray(char[] array1, char[] array2) {
-		int i = 0;
+		int pos = 0;
 		char[] array3 = new char[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static boolean[] concatArray(boolean[] array1, boolean[] array2) {
-		int i = 0;
+		int pos = 0;
 		boolean[] array3 = new boolean[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static String[] concatArray(String[] array1, String[] array2) {
-		int i = 0;
+		int pos = 0;
 		String[] array3 = new String[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
 	}
 	
 	public static Object[] concatArray(Object[] array1, Object[] array2) {
-		int i = 0;
+		int pos = 0;
 		Object[] array3 = new Object[array1.length + array2.length];
-		for (; i < array1.length; i++) {
-			array3[i] = array1[i];
+		for (int i = 0; i < array1.length; i++) {
+			array3[pos] = array1[i];
+			pos++;
 		}
 		
-		for (; i < array1.length + array2.length; i++) {
-			array3[i] = array2[i];
+		for (int i = 0; i < array2.length; i++) {
+			array3[pos] = array2[i];
+			pos++;
 		}
 		
 		return array3;
