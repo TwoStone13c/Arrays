@@ -2333,4 +2333,18 @@ public class ArraysHelper {
 		return posX >= 0 && posY >= 0 &&
 				posX < array[0].length && posY < array.length;
 	}
+	
+	public static void floodFill(char[][] array, int x, int y) {
+		if (x < 0 || y < 0 || y >= array.length || x >= array[y].length)
+			return;
+		
+		if (array[y][x] == ' ') {
+			array[y][x] = '*';
+			
+			floodFill(array, x, y - 1);
+			floodFill(array, x + 1, y);
+			floodFill(array, x, y + 1);
+			floodFill(array, x - 1, y);
+		}
+	}
 }
