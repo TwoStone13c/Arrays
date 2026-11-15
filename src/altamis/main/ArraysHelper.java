@@ -2361,4 +2361,130 @@ public class ArraysHelper {
 			swap(array, random.nextInt(array.length), random.nextInt(array.length));
 		}
 	}
+	
+	public static void shuffle(short[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(short[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(int[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(int[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(long[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(long[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(float[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(float[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(double[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(double[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(char[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(char[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(boolean[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(boolean[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(String[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(String[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(Object[] array) {
+		int maxShuffle = Math.max(10, array.length / 10);
+		
+		for (int run = 0; run < maxShuffle; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
+	
+	public static void shuffle(Object[] array, int times) {
+		for (int run = 0; run < times; run++) {
+			swap(array, random.nextInt(array.length), random.nextInt(array.length));
+		}
+	}
 }
