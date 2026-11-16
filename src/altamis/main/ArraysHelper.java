@@ -2733,4 +2733,9 @@ public class ArraysHelper {
 			array[0] = temp;
 		}
 	}
+	
+	public static void rotate(byte[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
 }
