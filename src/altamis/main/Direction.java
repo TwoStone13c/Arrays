@@ -1,5 +1,5 @@
 package altamis.main;
 
 enum Direction {
-	RIGHT, LEfT
+	RIGHT, LEFT
 }
