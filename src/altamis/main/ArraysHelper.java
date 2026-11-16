@@ -2540,14 +2540,95 @@ public class ArraysHelper {
 		for (int i = 0; i < n % a.length; i++)
 			rotate(a, d);
 	}
-	
-	public static void upsideDown(byte[][] array) {
-		for (int i = 0; i < array.length / 2; i++) {
-			byte[] tmp = array[i];
-			
-			int endPos = array.length - 1 - i;
-			array[i] = array[endPos];
-			array[endPos] = tmp;
+
+	// ─── Upside Down (reverse row order) ─────────────────────────────────────────
+	public static void upsideDown(byte[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			byte[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(short[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			short[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(int[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			int[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(long[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			long[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(float[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			float[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(double[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			double[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(char[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			char[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(boolean[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			boolean[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(String[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			String[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
+		}
+	}
+
+	public static void upsideDown(Object[][] a) {
+		for (int i = 0; i < a.length / 2; i++) {
+			Object[] t = a[i];
+			int e = a.length - 1 - i;
+			a[i] = a[e];
+			a[e] = t;
 		}
 	}
 }
