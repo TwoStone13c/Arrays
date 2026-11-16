@@ -2707,4 +2707,30 @@ public class ArraysHelper {
 		
 		return array3;
 	}
+	
+	public static void rotate(byte[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			byte temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			byte temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
 }
