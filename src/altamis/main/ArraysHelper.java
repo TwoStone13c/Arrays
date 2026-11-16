@@ -5,9 +5,6 @@ import java.util.function.IntFunction;
 import java.util.Arrays;
 
 public class ArraysHelper {
-	public enum Direction {
-		RIGHT, LEFT
-	}
 
 	static Random random = new Random();
 
