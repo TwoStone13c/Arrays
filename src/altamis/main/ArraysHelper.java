@@ -2738,4 +2738,283 @@ public class ArraysHelper {
 		for (int i = 0; i < nTimes % array.length; i++)
 			rotate(array, direction);
 	}
+	
+	public static void rotate(short[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			short temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			short temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(short[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
+	
+	public static void rotate(int[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			int temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			int temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(int[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
+	
+	public static void rotate(long[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			long temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			long temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(long[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
+	
+	public static void rotate(float[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			float temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			float temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(float[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
+	
+	public static void rotate(double[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			double temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			double temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(double[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
+	
+	public static void rotate(char[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			char temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			char temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(char[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
+	
+	public static void rotate(boolean[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			boolean temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			boolean temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(boolean[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
+	
+	public static void rotate(String[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			String temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			String temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(String[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
+	
+	public static void rotate(Object[] array, Direction direction) {
+		if (direction == Direction.RIGHT) {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			Object temp = array[endPos];
+			
+			for (int i = endPos; i < 0; i--)
+				array[i] = array[i - 1];
+			
+			array[0] = temp;
+		} else {
+			if (array.length < 2)
+				return;
+			
+			int endPos = array.length - 1;
+			Object temp = array[endPos];
+			
+			for (int i = 0; i < endPos; i--)
+				array[i] = array[i + 1];
+			
+			array[0] = temp;
+		}
+	}
+	
+	public static void rotate(Object[] array, int nTimes, Direction direction) {
+		for (int i = 0; i < nTimes % array.length; i++)
+			rotate(array, direction);
+	}
 }
