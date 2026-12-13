@@ -5,7 +5,6 @@ import altamis.beta.ArrayPrinting;
 import altamis.beta.ArraySearch;
 import altamis.beta.ArrayTransform;
 import altamis.beta.Direction;
-import altamis.main.ArraysHelper;
 
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
@@ -22,40 +21,47 @@ public final class ArrayCompatibilityTest {
 	public static void main(String[] args) throws Exception {
 		int tested = 0;
 		for (Class<?> betaClass : new Class<?>[] { ArrayCreation.class, ArrayPrinting.class,
-				ArraySearch.class, ArrayTransform.class }) {
-			for (Method betaMethod : betaClass.getDeclaredMethods()) {
-				if (!Modifier.isPublic(betaMethod.getModifiers())
-						|| !Modifier.isStatic(betaMethod.getModifiers()))
-					continue;
+				ArraySearch.class, ArrayTransform.class })
+			tested += testMethods(betaClass);
+		int facadeTested = testMethods(altamis.beta.ArraysHelper.class);
 
-				Method originalMethod = findOriginalMethod(betaMethod);
-				Object[] betaArgs;
-				Object[] originalArgs;
-				try {
-					betaArgs = createArguments(betaMethod);
-					originalArgs = createArguments(originalMethod);
-				} catch (RuntimeException e) {
-					throw new AssertionError("Could not build arguments for " + betaMethod, e);
-				}
-				InvocationResult betaCall = invoke(betaMethod, betaArgs);
-				InvocationResult originalCall = invoke(originalMethod, originalArgs);
-
-				assertReturnType(betaMethod, betaCall.result);
-				assertReturnType(originalMethod, originalCall.result);
-				assertEquivalent(betaMethod, betaCall.output, originalCall.output);
-				if (!isRandomOperation(betaMethod.getName())) {
-					assertEquivalent(betaMethod, betaCall.result, originalCall.result);
-					assertEquivalent(betaMethod, betaArgs, originalArgs);
-				}
-				tested++;
-			}
-		}
-
-		int originalMethodCount = countPublicStaticMethods(ArraysHelper.class);
-		if (tested != originalMethodCount)
+		int originalMethodCount = countPublicStaticMethods(altamis.main.ArraysHelper.class);
+		if (tested != originalMethodCount || facadeTested != originalMethodCount)
 			throw new AssertionError("Tested " + tested + " beta methods, but the original has "
-					+ originalMethodCount);
-		System.out.println("Passed compatibility checks for all " + tested + " beta methods.");
+					+ originalMethodCount + " and the facade has " + facadeTested);
+		System.out.println("Passed compatibility checks for all " + tested
+				+ " utility methods and " + facadeTested + " facade methods.");
+	}
+
+	private static int testMethods(Class<?> betaClass) throws Exception {
+		int tested = 0;
+		for (Method betaMethod : betaClass.getDeclaredMethods()) {
+			if (!Modifier.isPublic(betaMethod.getModifiers())
+					|| !Modifier.isStatic(betaMethod.getModifiers()))
+				continue;
+
+			Method originalMethod = findOriginalMethod(betaMethod);
+			Object[] betaArgs;
+			Object[] originalArgs;
+			try {
+				betaArgs = createArguments(betaMethod);
+				originalArgs = createArguments(originalMethod);
+			} catch (RuntimeException e) {
+				throw new AssertionError("Could not build arguments for " + betaMethod, e);
+			}
+			InvocationResult betaCall = invoke(betaMethod, betaArgs);
+			InvocationResult originalCall = invoke(originalMethod, originalArgs);
+
+			assertReturnType(betaMethod, betaCall.result);
+			assertReturnType(originalMethod, originalCall.result);
+			assertEquivalent(betaMethod, betaCall.output, originalCall.output);
+			if (!isRandomOperation(betaMethod.getName())) {
+				assertEquivalent(betaMethod, betaCall.result, originalCall.result);
+				assertEquivalent(betaMethod, betaArgs, originalArgs);
+			}
+			tested++;
+		}
+		return tested;
 	}
 
 	private static int countPublicStaticMethods(Class<?> type) {
@@ -73,7 +79,7 @@ public final class ArrayCompatibilityTest {
 			if (parameterTypes[i] == Direction.class)
 				parameterTypes[i] = altamis.main.Direction.class;
 		}
-		return ArraysHelper.class.getMethod(betaMethod.getName(), parameterTypes);
+		return altamis.main.ArraysHelper.class.getMethod(betaMethod.getName(), parameterTypes);
 	}
 
 	private static Object[] createArguments(Method method) {
