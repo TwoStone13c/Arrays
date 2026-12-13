@@ -1,4 +1,4 @@
-package altamis.beta;
+package altamis.main;
 
 
 /** Searches arrays and performs basic board and flood-fill operations. */
