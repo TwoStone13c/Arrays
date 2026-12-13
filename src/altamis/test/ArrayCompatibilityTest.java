@@ -1,10 +1,10 @@
 package altamis.test;
 
-import altamis.beta.ArrayCreation;
-import altamis.beta.ArrayPrinting;
-import altamis.beta.ArraySearch;
-import altamis.beta.ArrayTransform;
-import altamis.beta.Direction;
+import altamis.main.ArrayCreation;
+import altamis.main.ArrayPrinting;
+import altamis.main.ArraySearch;
+import altamis.main.ArrayTransform;
+import altamis.main.Direction;
 
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
@@ -21,44 +21,44 @@ public final class ArrayCompatibilityTest {
 
 	public static void main(String[] args) throws Exception {
 		int tested = 0;
-		for (Class<?> betaClass : new Class<?>[] { ArrayCreation.class, ArrayPrinting.class,
+		for (Class<?> utilityClass : new Class<?>[] { ArrayCreation.class, ArrayPrinting.class,
 				ArraySearch.class, ArrayTransform.class })
-			tested += testMethods(betaClass);
-		int facadeTested = testMethods(altamis.beta.ArraysHelper.class);
+			tested += testMethods(utilityClass);
+		int facadeTested = testMethods(altamis.main.ArraysHelper.class);
 
-		int originalMethodCount = countPublicStaticMethods(altamis.main.ArraysHelper.class);
+		int originalMethodCount = countPublicStaticMethods(altamis.deprecated.ArraysHelper.class);
 		if (tested != originalMethodCount || facadeTested != originalMethodCount)
-			throw new AssertionError("Tested " + tested + " beta methods, but the original has "
+			throw new AssertionError("Tested " + tested + " utility methods, but the deprecated API has "
 					+ originalMethodCount + " and the facade has " + facadeTested);
 		System.out.println("Passed compatibility checks for all " + tested
 				+ " utility methods and " + facadeTested + " facade methods.");
 	}
 
-	private static int testMethods(Class<?> betaClass) throws Exception {
+	private static int testMethods(Class<?> utilityClass) throws Exception {
 		int tested = 0;
-		for (Method betaMethod : betaClass.getDeclaredMethods()) {
-			if (!Modifier.isPublic(betaMethod.getModifiers())
-					|| !Modifier.isStatic(betaMethod.getModifiers()))
+		for (Method utilityMethod : utilityClass.getDeclaredMethods()) {
+			if (!Modifier.isPublic(utilityMethod.getModifiers())
+					|| !Modifier.isStatic(utilityMethod.getModifiers()))
 				continue;
 
-			Method originalMethod = findOriginalMethod(betaMethod);
-			Object[] betaArgs;
+			Method originalMethod = findDeprecatedMethod(utilityMethod);
+			Object[] utilityArgs;
 			Object[] originalArgs;
 			try {
-				betaArgs = createArguments(betaMethod);
+				utilityArgs = createArguments(utilityMethod);
 				originalArgs = createArguments(originalMethod);
 			} catch (RuntimeException e) {
-				throw new AssertionError("Could not build arguments for " + betaMethod, e);
+				throw new AssertionError("Could not build arguments for " + utilityMethod, e);
 			}
-			InvocationResult betaCall = invoke(betaMethod, betaArgs);
+			InvocationResult utilityCall = invoke(utilityMethod, utilityArgs);
 			InvocationResult originalCall = invoke(originalMethod, originalArgs);
 
-			assertReturnType(betaMethod, betaCall.result);
+			assertReturnType(utilityMethod, utilityCall.result);
 			assertReturnType(originalMethod, originalCall.result);
-			assertEquivalent(betaMethod, betaCall.output, originalCall.output);
-			if (!isRandomOperation(betaMethod.getName())) {
-				assertEquivalent(betaMethod, betaCall.result, originalCall.result);
-				assertEquivalent(betaMethod, betaArgs, originalArgs);
+			assertEquivalent(utilityMethod, utilityCall.output, originalCall.output);
+			if (!isRandomOperation(utilityMethod.getName())) {
+				assertEquivalent(utilityMethod, utilityCall.result, originalCall.result);
+				assertEquivalent(utilityMethod, utilityArgs, originalArgs);
 			}
 			tested++;
 		}
@@ -74,13 +74,13 @@ public final class ArrayCompatibilityTest {
 		return count;
 	}
 
-	private static Method findOriginalMethod(Method betaMethod) throws NoSuchMethodException {
-		Class<?>[] parameterTypes = betaMethod.getParameterTypes().clone();
+	private static Method findDeprecatedMethod(Method utilityMethod) throws NoSuchMethodException {
+		Class<?>[] parameterTypes = utilityMethod.getParameterTypes().clone();
 		for (int i = 0; i < parameterTypes.length; i++) {
 			if (parameterTypes[i] == Direction.class)
-				parameterTypes[i] = altamis.main.Direction.class;
+				parameterTypes[i] = altamis.deprecated.Direction.class;
 		}
-		return altamis.main.ArraysHelper.class.getMethod(betaMethod.getName(), parameterTypes);
+		return altamis.deprecated.ArraysHelper.class.getMethod(utilityMethod.getName(), parameterTypes);
 	}
 
 	private static Object[] createArguments(Method method) {
@@ -92,8 +92,8 @@ public final class ArrayCompatibilityTest {
 				args[i] = createArray(type);
 			} else if (type == Direction.class) {
 				args[i] = Direction.RIGHT;
-			} else if (type == altamis.main.Direction.class) {
-				args[i] = altamis.main.Direction.RIGHT;
+			} else if (type == altamis.deprecated.Direction.class) {
+				args[i] = altamis.deprecated.Direction.RIGHT;
 			} else {
 				args[i] = createScalar(method, i, type);
 			}

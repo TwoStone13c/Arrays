@@ -1,4 +1,4 @@
-package altamis.beta;
+package altamis.main;
 
 import java.util.Arrays;
 import java.util.Random;
