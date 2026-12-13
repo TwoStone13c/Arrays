@@ -5,7 +5,8 @@ two-dimensional arrays.
 
 ## Packages
 
-- `altamis.main` contains the original `ArraysHelper` API.
+- `altamis.main.ArraysHelper` is the original, deprecated API. Use
+  `altamis.beta.ArraysHelper` or the focused beta utilities for new code.
 - `altamis.beta` contains the reorganized API, split by responsibility:
   - `ArrayCreation` creates, populates, and copies arrays.
   - `ArrayPrinting` prints arrays and formats them as strings.
