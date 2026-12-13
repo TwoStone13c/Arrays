@@ -15,12 +15,20 @@ public final class ArrayPrinting {
 		System.out.println(sb);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(Object[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-5s", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(Object[][] a) {
 		if (a == null)
 			return;
@@ -28,12 +36,20 @@ public final class ArrayPrinting {
 			printRow(i -> String.format("%-5s", r[i]), r.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(byte[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-5d", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(byte[][] a) {
 		if (a == null)
 			return;
@@ -41,12 +57,20 @@ public final class ArrayPrinting {
 			printRow(i -> String.format("%-5d", r[i]), r.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(short[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-10d", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(short[][] a) {
 		if (a == null)
 			return;
@@ -54,12 +78,20 @@ public final class ArrayPrinting {
 			printRow(i -> String.format("%-10d", r[i]), r.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(int[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-15d", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(int[][] a) {
 		if (a == null)
 			return;
@@ -67,12 +99,20 @@ public final class ArrayPrinting {
 			printRow(i -> String.format("%-15d", r[i]), r.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(long[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-19d", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(long[][] a) {
 		if (a == null)
 			return;
@@ -80,12 +120,20 @@ public final class ArrayPrinting {
 			printRow(i -> String.format("%-19d", r[i]), r.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(float[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-15f", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(float[][] a) {
 		if (a == null)
 			return;
@@ -93,12 +141,20 @@ public final class ArrayPrinting {
 			printRow(i -> String.format("%-15f", r[i]), r.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(double[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-20f", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(double[][] a) {
 		if (a == null)
 			return;
@@ -106,12 +162,20 @@ public final class ArrayPrinting {
 			printRow(i -> String.format("%-20f", r[i]), r.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(char[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-5c", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(char[][] a) {
 		if (a == null)
 			return;
@@ -119,12 +183,20 @@ public final class ArrayPrinting {
 			printRow(i -> String.format("%-5c", r[i]), r.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(boolean[] a) {
 		if (a == null)
 			return;
 		printRow(i -> String.format("%-5b", a[i]), a.length);
 	}
 
+	/**
+	 * Prints the supplied array to standard output.
+	 * @param a array to format
+	 */
 	public static void printArray(boolean[][] a) {
 		if (a == null)
 			return;
@@ -133,6 +205,11 @@ public final class ArrayPrinting {
 	}
 
 	// ─── To String ───────────────────────────────────────────────────────────
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(byte[] a) {
 		StringBuilder sb = new StringBuilder(a.length * 6);
 		for (byte v : a)
@@ -140,6 +217,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(byte[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (byte[] r : a) {
@@ -150,6 +232,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(short[] a) {
 		StringBuilder sb = new StringBuilder(a.length * 6);
 		for (short v : a)
@@ -157,6 +244,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(short[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (short[] r : a) {
@@ -167,6 +259,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(int[] a) {
 		StringBuilder sb = new StringBuilder(a.length * 6);
 		for (int v : a)
@@ -174,6 +271,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(int[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (int[] r : a) {
@@ -184,6 +286,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(long[] a) {
 		StringBuilder sb = new StringBuilder(a.length * 20);
 		for (long v : a)
@@ -191,6 +298,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(long[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (long[] r : a) {
@@ -201,6 +313,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(float[] a) {
 		StringBuilder sb = new StringBuilder(a.length * 16);
 		for (float v : a)
@@ -208,6 +325,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(float[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (float[] r : a) {
@@ -218,6 +340,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(double[] a) {
 		StringBuilder sb = new StringBuilder(a.length * 21);
 		for (double v : a)
@@ -225,6 +352,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(double[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (double[] r : a) {
@@ -235,6 +367,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(char[] a) {
 		StringBuilder sb = new StringBuilder(a.length * 2);
 		for (char v : a)
@@ -242,6 +379,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(char[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (char[] r : a) {
@@ -252,6 +394,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(boolean[] a) {
 		StringBuilder sb = new StringBuilder(a.length * 6);
 		for (boolean v : a)
@@ -259,6 +406,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(boolean[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (boolean[] r : a) {
@@ -269,6 +421,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(String[] a) {
 		StringBuilder sb = new StringBuilder();
 		for (String v : a)
@@ -276,6 +433,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(String[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (String[] r : a) {
@@ -286,6 +448,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(Object[] a) {
 		StringBuilder sb = new StringBuilder();
 		for (Object v : a)
@@ -293,6 +460,11 @@ public final class ArrayPrinting {
 		return sb.toString();
 	}
 
+	/**
+	 * Returns a formatted string representation of the supplied array.
+	 * @param a array to format
+	 * @return formatted representation of the array
+	 */
 	public static String toString(Object[][] a) {
 		StringBuilder sb = new StringBuilder();
 		for (Object[] r : a) {
