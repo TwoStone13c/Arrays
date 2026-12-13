@@ -15,8 +15,8 @@ import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 import java.util.Objects;
 
-public final class ArraysBetaCompatibilityTest {
-	private ArraysBetaCompatibilityTest() {
+public final class ArrayCompatibilityTest {
+	private ArrayCompatibilityTest() {
 	}
 
 	public static void main(String[] args) throws Exception {
