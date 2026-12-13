@@ -4,6 +4,13 @@ import java.util.Random;
 import java.util.function.IntFunction;
 import java.util.Arrays;
 
+/**
+ * Original array utility API.
+ *
+ * @deprecated Use {@link altamis.beta.ArraysHelper} or the focused utilities in
+ *             {@code altamis.beta} instead.
+ */
+@Deprecated
 public class ArraysHelper {
 
 	static Random random = new Random();
