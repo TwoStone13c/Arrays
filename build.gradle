@@ -1,0 +1,58 @@
+plugins {
+    id 'java-library'
+}
+
+group = 'altamis'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+    withSourcesJar()
+    withJavadocJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+    options.compilerArgs += ['-Xlint:all']
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['src']
+            exclude 'altamis/test/**'
+        }
+    }
+    test {
+        java {
+            srcDirs = ['src/altamis/test']
+        }
+    }
+}
+
+tasks.register('compatibilityTest', JavaExec) {
+    group = 'verification'
+    description = 'Runs the API compatibility check against the deprecated implementation.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'altamis.test.ArrayCompatibilityTest'
+}
+
+tasks.named('test') {
+    dependsOn tasks.named('compatibilityTest')
+    failOnNoDiscoveredTests = false
+}
+
+tasks.named('javadoc') {
+    exclude 'altamis/deprecated/**'
+}
+
+tasks.named('jar') {
+    manifest {
+        attributes(
+            'Implementation-Title': 'Arrays',
+            'Implementation-Version': project.version
+        )
+    }
+}

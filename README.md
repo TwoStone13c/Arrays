@@ -1,29 +1,27 @@
 # Arrays
 
-Java utilities for creating, printing, searching, and transforming one- and
-two-dimensional arrays.
+Arrays is a Java library of convenience methods for creating, printing,
+searching, and transforming one- and two-dimensional arrays.
 
-## Packages
+## API
 
-- `altamis.main` contains the reorganized API, split by responsibility:
-  - `ArrayCreation` creates, populates, and copies arrays.
-  - `ArrayPrinting` prints arrays and formats them as strings.
-  - `ArraySearch` searches arrays and provides board-boundary and flood-fill
-    helpers.
-  - `ArrayTransform` swaps, reverses, shuffles, concatenates, and rotates
-    arrays.
-  - `Direction` specifies left or right rotation.
-- `altamis.deprecated.ArraysHelper` contains the original, deprecated API.
-  Use the utilities in `altamis.main` for new code.
+The current API is in `altamis.main`:
 
-For a single-class entry point to the reorganized API, use
-`altamis.main.ArraysHelper`. It delegates to the focused utility classes, so
-applications can import one class instead of importing each utility.
+- `ArraysHelper` is a single-class facade for all utility methods.
+- `ArrayCreation` creates, populates, and copies arrays.
+- `ArrayPrinting` prints arrays and formats them as strings.
+- `ArraySearch` searches arrays and provides bounds-checking and flood-fill
+  helpers.
+- `ArrayTransform` swaps, reverses, shuffles, concatenates, and rotates arrays.
+- `Direction` specifies left or right rotation.
 
-## Quick start
+The original API remains in `altamis.deprecated` for compatibility. Use
+`altamis.main` for new code.
 
-The following example creates an array, fills it with random integers from
-`0` (inclusive) to `10` (exclusive), searches it, rotates it, and formats it:
+## Example
+
+Create an array, fill it with random integers from `0` (inclusive) to `10`
+(exclusive), search it, rotate it, and format it:
 
 ```java
 import altamis.main.ArraysHelper;
@@ -37,42 +35,49 @@ ArraysHelper.rotate(values, 2, Direction.RIGHT);
 System.out.println(ArraysHelper.toString(values));
 ```
 
-The API also supports two-dimensional arrays. For example,
-`ArraysHelper.upsideDown(matrix)` reverses the order of the rows, while
-`ArraysHelper.findAll(matrix, value)` returns the row and column coordinates
-of each match.
+For two-dimensional arrays, `ArraysHelper.upsideDown(matrix)` reverses the row
+order, and `ArraysHelper.findAll(matrix, value)` returns the coordinates of
+each match. You can also import the focused utility classes directly, such as
+`ArrayCreation` or `ArraySearch`.
 
-You can call the focused classes directly instead of the facade when you want
-to group calls by responsibility:
+## Requirements
 
-```java
-import altamis.main.ArrayCreation;
-import altamis.main.ArraySearch;
+- JDK 17 or newer
+- Gradle Wrapper (included; no separate Gradle installation required)
 
-int[] values = ArrayCreation.newArrayInt(5);
-ArrayCreation.populate(values);
-int[] matches = ArraySearch.findAll(values, 0);
-```
+On macOS and Linux, run `./gradlew`. On Windows, use `gradlew.bat`.
 
-## Build and test
+## Gradle tasks
 
-The repository does not currently include a Maven or Gradle build. With JDK 17
-or newer, compile the source and run the compatibility check from the
-repository root:
+Run a full build, including compilation, Javadocs, JAR packaging, and the
+compatibility check:
 
 ```sh
-mkdir -p out
-javac -Xlint:all -d out src/altamis/deprecated/*.java src/altamis/main/*.java src/altamis/test/*.java
-java -cp out altamis.test.ArrayCompatibilityTest
+./gradlew build
 ```
 
-The compatibility check exercises the reorganized utility methods and the
+Common individual tasks:
+
+```sh
+./gradlew test        # Run the API compatibility check
+./gradlew jar         # Build the library JAR
+./gradlew sourcesJar  # Build a JAR containing the Java sources
+./gradlew javadoc     # Generate API documentation
+./gradlew javadocJar  # Build a JAR containing the documentation
+./gradlew clean       # Remove generated build files
+```
+
+Artifacts are written to `build/libs/`:
+
+- `arrays-1.0.0.jar` — compiled library
+- `arrays-1.0.0-sources.jar` — library sources
+- `arrays-1.0.0-javadoc.jar` — generated API documentation
+
+To prepare a release with a new version, update `version` in `build.gradle`,
+then run `./gradlew clean build`. Upload the generated JAR from `build/libs/`
+to the corresponding GitHub Release.
+
+The compatibility check exercises all reorganized utility methods and the
 `ArraysHelper` facade against the original `altamis.deprecated.ArraysHelper`
 API. It compares deterministic results, mutations, and printed output;
 randomized methods are invoked and their return types checked.
-
-Generate API documentation for the reorganized API with:
-
-```sh
-javadoc -Xdoclint:all -d out/javadoc src/altamis/main/*.java
-```
