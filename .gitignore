@@ -4,6 +4,10 @@
 *.ctxt
 /.gradle/
 /build/
+
+### IntelliJ IDEA ###
+/.idea/
+
 .mtj.tmp/
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
